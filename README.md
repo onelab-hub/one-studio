@@ -2,7 +2,7 @@
 
 Static site for Onezendo and its One Studio portfolio.
 
-`index.html` is the Onezendo home page (parent company of Onezendo Studio, Onezendo Link and Onezendo Editorial; founder-approved combination, 5 December 2026). The One Studio home moved to `studio/index.html`; every other page kept its URL. Onezendo fonts are the self-hosted Inter files in `fonts/` (`inter-700.woff` and `interdisplay-800.woff` added, SIL Open Font Licence).
+`index.html` is the Onezendo home page: a partner-facing portfolio showing the sample websites, with no prices (founder-approved, 5 December 2026). The One Studio home moved to `studio/index.html`; every other page kept its URL. Onezendo fonts are the self-hosted Inter files in `fonts/` (`inter-700.woff` and `interdisplay-800.woff` added, SIL Open Font Licence).
 
 One Studio pages: `studio/index.html` (home), `work.html` (portfolio), `services.html` (Starter website and One Studio Care), `about.html`, `contact.html`, `privacy.html`.
 
