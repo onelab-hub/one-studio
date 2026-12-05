@@ -1,8 +1,10 @@
 # One Studio
 
-Static portfolio site for One Studio ("Your ideas. Beautifully online.").
+Static site for Onezendo and its One Studio portfolio.
 
-Pages: `index.html` (home), `work.html` (portfolio), `services.html` (Starter website and One Studio Care), `about.html`, `contact.html`, `privacy.html`.
+`index.html` is the Onezendo home page (parent company of Onezendo Studio, Onezendo Link and Onezendo Editorial; founder-approved combination, 5 December 2026). The One Studio home moved to `studio/index.html`; every other page kept its URL. Onezendo fonts are the self-hosted Inter files in `fonts/` (`inter-700.woff` and `interdisplay-800.woff` added, SIL Open Font Licence).
+
+One Studio pages: `studio/index.html` (home), `work.html` (portfolio), `services.html` (Starter website and One Studio Care), `about.html`, `contact.html`, `privacy.html`.
 
 Category samples (made-up "One ___" businesses that take bookings, labelled on every page). Each is one page in three styles with a switch; `#style` at the end of the link opens a style, and the first style listed is the default:
 
